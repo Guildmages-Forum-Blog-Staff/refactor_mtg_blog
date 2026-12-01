@@ -188,7 +188,7 @@ Sideboarding for each matchup, shown below:
 
 ## Closing Thoughts
 I think I was lucky in every sense this time. The deck was strong, and it's a deck I like. The metagame was good, with lots of favorable matchups. My pairings were good too: I never faced the hardest matchups, Affinity / Domain Zoo. Seeing [Sekun](/en/authors/Sekun/) sitting nearby the whole time really had me scared of getting paired against him.
-I was lucky in the win-and-in as well, drawing [Storm](https://guildmagesforum.tw/Modern-Ruby-Storm/), against which I reportedly have a win rate over 80%. All I could say to my opponent was sorry.
+I was lucky in the win-and-in as well, drawing [Storm](https://guildmagesforum.tw/en/Modern-Ruby-Storm/), against which I reportedly have a win rate over 80%. All I could say to my opponent was sorry.
 The results were good too. In the third-place match against Han, I misplayed and didn't hold up {% mtglink "The Wandering Emperor" alt="Wandering Emperor" %}, but I drew a card that let me answer his power turn. After that, his hand wasn't strong enough in the back-and-forth, and I won the match.
 At almost every MIT my goal has been top 8, and a few times I fell just short. This time, going beyond top 8 and even earning a Pro Tour spot feels like putting my past regrets to rest.
 
