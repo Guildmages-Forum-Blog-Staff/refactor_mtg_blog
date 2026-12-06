@@ -1,7 +1,7 @@
 ---
 title: "回顧 2026 年的魔法風雲會"
 date: "12/6/2026, 8:33:35 PM"
-updated: "2026-12-06 20:46:33"
+updated: "2026-12-06 21:18:08"
 preview: false
 categories:
   - "Others"
@@ -52,7 +52,7 @@ excerpt: "來回顧一下2026年魔法風雲會的七個系列……真的有點
 
 如果有經歷過上次洛溫的人，一定遇過二回 {% mtglink "Bitterblossom" %} 的恐怖。每回合生1/1飛行竟然只要痛1點血，這代價實在太小了。不過，現在我們把苦花做成生物就太弱了，畢竟處理生物的方式有千百種。另一個問題是，新洛溫其實沒出幾張仙靈，而且大部分強度都只能在限制賽用，實在是滿可惜的。
 
-講到仙靈，就一定會提到仙靈王[高橋優太](https://mtg.fandom.com/wiki/Yuta_Takahashi)，他的推特ID Vendilion指的就是舊洛溫的 {% mtglink "Vendilion Clique" %} 。而他2021年的世界冠軍設計牌 {% mtglink "Faerie Mastermind" %} 理所當然地也是仙靈，雖然戴眼鏡的仙靈看起來有點怪怪的就是XD
+講到仙靈，就一定會提到仙靈王[高橋優太](https://mtg.fandom.com/wiki/Yuta_Takahashi)，他的推特ID Vendilion指的就是舊洛溫的 {% mtglink "Vendilion Clique" %} 。而他2021年的世界冠軍設計牌 {% mtglink "Faerie Mastermind" "mom" %} 理所當然地也是仙靈，雖然戴眼鏡的仙靈看起來有點怪怪的就是XD
 
 ## 忍者龜（Teenage Mutant Ninja Turtles, [TMT](https://scryfall.com/sets/tmt)） 
 
@@ -90,7 +90,7 @@ excerpt: "來回顧一下2026年魔法風雲會的七個系列……真的有點
 
 ![](https://images.guildmagesforum.tw/posts/2026-Set-Review/e5d5a6b9c352.webp)
 
-這兩張要一起講。 {% mtglink "The Last Ronin's Technique" alt="最後的浪人" %} 是2020年出的忍者龜[漫畫](https://www.books.com.tw/products/E050289347?srsltid=AY6E961Co61X7tlpb0UkzxCisT5fdkVdiDDaGGuulo9u8Bak_g2FEwXg)，在講述最後一名倖存的忍者龜踏上復仇之路的故事。所以 {% mtglink "The Last Ronin's Technique" %} 生出的那三隻1/1精靈忍者龜，其實就是死去的那三個人。
+這兩張要一起講。 {% mtglink "The Last Ronin" alt="最後的浪人" %} 是2020年出的忍者龜[漫畫](https://www.books.com.tw/products/E050289347?srsltid=AY6E961Co61X7tlpb0UkzxCisT5fdkVdiDDaGGuulo9u8Bak_g2FEwXg)，在講述最後一名倖存的忍者龜踏上復仇之路的故事。所以 {% mtglink "The Last Ronin's Technique" %} 生出的那三隻1/1精靈忍者龜，其實就是死去的那三個人。
 
 Sneak只要兩費就能生三隻在構築還是滿厲害的，先前就有人組過Dimir Midrange的改版Esper Ninja，種族是忍者也能配合 {% mtglink "Kaito, Bane of Nightmares" %} 的 [+1] 效果。不過混白帶來的代價就是Mana Base不穩定，大多數人還是保持藍黑而已。另外 {% mtglink "Kaito, Bane of Nightmares" alt="魁渡" %} 也快要退休了，我想忍者要等到下次回神河才能再拿出來玩了。
 
@@ -113,18 +113,17 @@ SOS的限制賽也非常好玩，雖然破解之後大家都知道要拿五色�
 
 {% mtgcard "Flow State" %} 
 
-預覽時被評為新時代的 {% mtglink "Expressive Iteration" %} ，當時我覺得不能穩定的拿到兩張，可能比不上 {% mtglink "Stock Up" %} 。然而，當時的Izzet Prowess裡面巫術的比例很高，有 {% mtglink "Sleight of Hand" %} 、 {% mtglink "Boomerang Basics" %} 。而 {% mtglink "Flow State" %} 自己也是巫術，通常還會補個幾張巫術燒 {% mtglink "Impractical Joke" %} 。整副套牌瞬間巫術的比例差不多，實戰上要拿到兩張的機率不低，算是有點看走眼了。而因為 {% mtglink "Expressive Iteration" %} 在先驅跟薪傳被禁， {% mtglink "Flow State" %} 正好補上了這個空缺，是這兩個賽制藍色tempo套牌的新希望。預計在明年的先驅大賽上會被大量使用。
+預覽時被評為新時代的 {% mtglink "Expressive Iteration" "stx" %} ，當時我覺得不能穩定的拿到兩張，可能比不上 {% mtglink "Stock Up" %} 。然而，當時的Izzet Prowess裡面巫術的比例很高，有 {% mtglink "Sleight of Hand" %} 、 {% mtglink "Boomerang Basics" %} 。而 {% mtglink "Flow State" %} 自己也是巫術，通常還會補個幾張巫術燒 {% mtglink "Impractical Joke" %} 。整副套牌瞬間巫術的比例差不多，實戰上要拿到兩張的機率不低，算是有點看走眼了。而因為 {% mtglink "Expressive Iteration" "stx" %} 在先驅跟薪傳被禁， {% mtglink "Flow State" %} 正好補上了這個空缺，是這兩個賽制藍色tempo套牌的新希望。預計在明年的先驅大賽上會被大量使用。
 
 {% mtgcard "Tablet of Discovery" %} 
 
-這張牌就是隱藏的寶石，預覽的時候根本沒幾個人注意到，當時的控制大家都還在用 {% mtglink "Resonating Lute" %} XD 直到PT SOS開打，有團隊將石板放進Jeskai Control中才讓大家注意到它。這張非常契合控制套牌，同時可以加速+衝動抽一，用起來非常舒服。更能幫助你提早兩回合用出 {% mtglink "Jeskai Revelation" %} ，若能結算就能打通勝利的道路。
+這張牌就是隱藏的寶石，預覽的時候根本沒幾個人注意到，當時的控制大家都還在用 {% mtglink "Resonating Lute" %} XD 直到PT SOS開打，有團隊將 {% mtglink "Tablet of Discovery" alt="石板" %} 放進Jeskai Control中才讓大家注意到它。這張非常契合控制套牌，同時可以加速+衝動抽一，用起來非常舒服。更能幫助你提早兩回合用出 {% mtglink "Jeskai Revelation" %} ，若能結算就能打通勝利的道路。
 
 {% mtgcard "Practiced Offense" %} 
 
 > 大家一起來跑步～
 
-是另一張預覽的時候沒看出來的強牌。以往這種全家放豆的牌大多是限制賽用牌，
-但是這次有返照加上還有連擊可以選，在生物鋪場或強攻套牌中使用，有機會能提前1～2回合斬殺。現在各種帶白的生物套牌幾乎都會放個幾張。
+是另一張預覽的時候沒看出來的強牌。以往這種全家放豆的牌大多是限制賽用牌，但是這次有返照加上還有連擊可以選，在生物鋪場或強攻套牌中使用，有機會能提前1～2回合斬殺。現在各種帶白的生物套牌幾乎都會放個幾張。
 
 {% mtgcard "Improvisation Capstone" %} 
 
@@ -136,7 +135,7 @@ SOS的Lesson雖然有這個副類別，但是這個系列完全沒有能跟Lesso
 
 ![](https://images.guildmagesforum.tw/posts/2026-Set-Review/9a89be7eaf52.webp)
 
-又輪到漫威系列了……咦？我說了又嗎？經歷了蜘蛛人（[SPM](https://scryfall.com/sets/spm)）和忍者龜兩個悽慘的UB之後，我相信大部分的人對合作系列都信心缺缺。不過先不論構築用牌的部分，我自己是覺得MSH的限制賽比前兩者好玩多了。可能是因為MSH是大系列，牌比較多。另外就是調色手段完整，讓輪抽也能拿綠底的多色套牌，變化性比前兩個UB高了不少。當然，UB的老問題還是存在，大概是因為UB的牌很難重印，強度都是偏低的。如果真的沒有特別興趣，省下錢直接去收一些單卡也沒關係。
+又輪到漫威系列了……咦？我說了又嗎？經歷了蜘蛛人（[SPM](https://scryfall.com/sets/spm)）和忍者龜（[TMT](https://scryfall.com/sets/tmt)）兩個悽慘的UB之後，我相信大部分的人對合作系列都信心缺缺。不過先不論構築用牌的部分，我自己是覺得MSH的限制賽比前兩者好玩多了。可能是因為MSH是大系列，牌比較多。另外就是調色手段完整，讓輪抽也能拿綠底的多色套牌，變化性比前兩個UB高了不少。當然，UB的老問題還是存在，大概是因為UB的牌很難重印，強度都是偏低的。如果真的沒有特別興趣，省下錢直接去收一些單卡也沒關係。
 
 
 {% mtgcard "The Mind Stone" %} 
@@ -149,7 +148,7 @@ SOS的Lesson雖然有這個副類別，但是這個系列完全沒有能跟Lesso
 
 {% mtgcard "Mjölnir, Hammer of Thor" %} 
 
-索爾的鎚子。為了表現出只有特定的人可以拿起來，特定弄了一個Equip worthy，只讓紅/白色的非惡人傳奇生物才能佩帶。於是就出現了各種讓MTG的壞蛋角色拿雷神之槌的梗圖，像是Elesh Norn或是Heliod，畢竟聯名前MTG沒有反派（Villain）這個生物類別XD
+索爾的鎚子。為了表現出只有特定的人可以拿起來，特定弄了一個Equip worthy，只讓紅/白色的非惡人傳奇生物才能佩帶。於是就出現了各種讓MTG的壞蛋角色拿雷神之鎚的梗圖，像是[Elesh Norn](https://scryfall.com/card/one/10/elesh-norn-mother-of-machines)或是[Helio](https://scryfall.com/card/pthb/18p/heliod-sun-crowned)d，畢竟聯名前MTG沒有反派（Villain）這個生物類別XD
 
 {% mtgcard "The Super Hero Civil War" %} 
 
