@@ -1,7 +1,7 @@
 ---
 title: "2027年標準輪替的影響與觀察方向"
 date: "12/10/2026, 8:25:36 PM"
-updated: "2026-12-10 20:28:12"
+updated: "2026-12-10 21:42:16"
 preview: false
 categories:
   - "Standard"
@@ -92,7 +92,7 @@ excerpt: "從WOE到DSK，七個系列即將告別標準。一起了解哪些牌�
 > 官方已公布的區域冠軍賽（RC）資訊，其中也包括舉辦在台灣的MIT#14。歡迎來讀這篇了解更多內容：[Play Update | 2026–27 Round 3 Regional Championship Promos and Qualifiers](https://magic.gg/news/play-update-2026-27-round-3-regional-championship-promos-and-qualifiers)
 
 {% mtgcard "Elspeth, Storm Slayer" "slp" %}
-<p style="text-align: center;"><a class="small">MIT#14與本季RC的參賽特卡。有興趣但還沒有資格的玩家，別忘了備戰新標準的LCQ喔</a></p>
+<p style="text-align: center;"><a class="small">MIT#14與本季RC的參賽特卡。有興趣但還沒有資格的玩家，別忘了備戰新標準的LCQ</a></p>
 
 
 ## 地牌輪替的影響
@@ -206,7 +206,7 @@ OTJ中常見於標準的生物牌不多，但相當關鍵。此外，部分永�
 
 ### 斑隆洛（Bloomburrow, [BLB](https://scryfall.com/sets/blb)）
 
-跟小動物們賽跑，你得「快、要更快！」。不僅是限制賽的高速體驗，BLB進入標準後，直接引領紅色快攻成為主流。紅白家鼠、紅快、地脈紅等套牌都曾佔據標準環境很長一段時間，直到核心單卡如 {% mtglink "Monstrous Rage" %} 、 {% mtglink "Heartfire Hero" %} 以及 {% mtglink "Screaming Nemesis" %} 等牌陸續被禁用，才稍微退居二線。
+跟小動物們賽跑，你得「**快、要更快！**」。不僅是限制賽的高速體驗，BLB進入標準後，直接引領紅色快攻成為主流。紅白家鼠、紅快、地脈紅等套牌都曾佔據標準環境很長一段時間，直到核心單卡如 {% mtglink "Monstrous Rage" %} 、 {% mtglink "Heartfire Hero" %} 以及 {% mtglink "Screaming Nemesis" %} 等牌陸續被禁用，才稍微退居二線。
 
 ![](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/c1454730fe5c.webp)
 
@@ -226,7 +226,7 @@ BLB中的低費咒語相當優秀，目前列出的牌，已是更具影響力�
 
 ### 暮悲邸：鬼屋驚魂（Duskmourn: House of Horror, [DSK](https://scryfall.com/sets/dsk)）
 
-若說BLB的基調是「快、要更快！」，那DSK的主旋律就是「強、要更強！」。DSK作為年末的標準賽制守門員，其牌張設計的強度與多元性，成功定調次一年度的標準環境，並帶來深遠的影響。
+若說BLB的基調是「快、要更快！」，那DSK的主旋律就是「**強、要更強！**」。DSK作為年末的標準賽制守門員，其牌張設計的強度與多元性，成功定調次一年度的標準環境，並帶來深遠的影響。
 
 ![](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/429faf49abce.webp)
 
@@ -263,7 +263,7 @@ Goodbye! Dimir Midrange! 作為核心單卡，節奏干擾的忍術（Ninjutsu�
 
 以下套牌的核心未必完全消失，但失去關鍵元件後，需調整構築、魔法力基底或遊戲計畫，才能在新標準維持競爭力。
 
-#### 1. 紅藍色組套牌
+**1. 紅藍色組套牌**
 以新興的[紅藍Mission](https://www.mtggoldfish.com/archetype/standard-izzet-mission-woe#paper)為例，這類套牌相當仰賴低費濾牌咒語。在失去一費濾牌 {% mtglink "Sleight of Hand" alt="變戲法" %} 後，紅藍色組無疑是被斷去一臂。接下來的觀察重點，仍是新標準是否印出第二張一費的藍色濾牌咒語。如果沒有，紅藍套牌的單回合連續咒語計畫將更不穩定，可能需往中速或控制調整。另一型的[紅藍靈技（Izzet Prowess）](https://www.mtggoldfish.com/archetype/standard-izzet-prowess-woe#paper) 還損失了 {% mtglink "Slickshot Show-Off" %} ，靈技套牌在新標準中可能會轉為紅底，並減少對藍色的依賴。
 
 #### [2. 藍黑控制（Dimir Control）](https://www.mtggoldfish.com/archetype/standard-dimir-control-woe#paper)
