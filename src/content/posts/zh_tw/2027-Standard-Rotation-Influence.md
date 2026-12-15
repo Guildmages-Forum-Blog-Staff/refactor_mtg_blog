@@ -1,7 +1,7 @@
 ---
 title: "2027年標準輪替的影響與觀察方向"
 date: "12/10/2026, 8:25:36 PM"
-updated: "2026-12-11 11:58:34"
+updated: "2026-12-15 14:20:54"
 preview: false
 categories:
   - "Standard"
@@ -22,7 +22,7 @@ excerpt: "從WOE到DSK，七個系列即將告別標準。一起了解哪些牌�
 
 ### 給新玩家的一分鐘速讀
 
-標準（Standard）是使用近期系列牌張的構築賽制，現行牌池涵蓋近三年的標準系列。輪替（Rotation）則是在每年第一個主要系列發售時，將最舊一年的系列移出標準，被移除的牌張便不再能於標準使用。下一次輪替將於2027年2月5日發生，共有7個系列移出標準。
+標準（Standard）是使用近期系列牌張的構築賽制，現行牌池涵蓋近三年的標準系列。輪替（Rotation）則是在每年第一個主要系列發售時，將最舊一年的系列移出標準，被移除的牌張便不再能於標準使用。下一次輪替將於2027年1月29日，於新系列NAU售前賽同時發生，共有7個系列移出標準<sup>[註1](#quote1)</sup>。
 
 不過，其中還有一個特例：2024年發售，但不會在本次輪替的**基石構築（Foundation, [FDN](https://scryfall.com/sets/fdn)）**。這個系列的設計使其在標準中可存續五年。其中涵蓋FDN主系列、Beginner Box與 Starter Collection的所有牌張，共512張非基本地牌。依其特殊標準輪替規則，這些牌預計可使用至2029年。不過，確切的輪替日期與後續處理方式，仍以官方公告為準。
 
@@ -43,10 +43,13 @@ excerpt: "從WOE到DSK，七個系列即將告別標準。一起了解哪些牌�
 
 ## 即將輪替的系列
 
-![](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/f06e684b3f0b.webp)
-<p style="text-align: center;"><a class="small">2027年標準輪替示意圖。圖中系列依官方標準輪替規則，將於 NAU 發售日退出標準。</a></p>
+> **Edit on Dec 15 2026:**
+> 根據威世智官方於2027年11月14日發布的[Collecting Nauctis: The Sunken Realm | A First Look](https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm)，2027標準輪替將於2027年1月29日的NAU售前賽同時發生，而非一周後2027年2月5日NAU正式發售才輪替。上一版的文稿內容有誤，在此更正。
 
-**圖上這7個系列，即將在2027年2月5日，於Nauctis: The Sunken Realm （[NAU](https://scryfall.com/sets/nau)）發售當天就從標準賽制輪替掉。** 一般而言，年度輪替會移除最舊一年的系列。因標準改制為三年賽制的時機，部分2023年系列延後至本次輪替才移出<sup>[註1](#quote1)</sup>。因此，本次輪替將移除7個標準系列，包含2024年的5個系列與2023年的2個系列。到了2028年，就會比照年度輪替規則，移除[2025年的6個標準系列](https://guildmagesforum.tw/2025-Set-Review/)。
+![](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/f06e684b3f0b.webp)
+<p style="text-align: center;"><a class="small">2027年標準輪替示意圖。圖中系列將於NAU售前賽開始當天輪替。</a></p>
+
+**圖上這7個系列，即將在2027年1月29日，於Nauctis: The Sunken Realm （[NAU](https://scryfall.com/sets/nau)）售前賽開始當天輪替。** 一般而言，年度輪替會移除最舊一年的系列。因標準改制為三年賽制的時機，部分2023年系列延後至本次輪替才移出<sup>[註2](#quote2)</sup>。因此，本次輪替將移除7個標準系列，包含2024年的5個系列與2023年的2個系列。到了2028年，就會比照年度輪替規則，移除[2025年的6個標準系列](https://guildmagesforum.tw/2025-Set-Review/)。
 
 若對特定系列中將輪替的關鍵牌張有興趣，可點擊下方連結前往對應段落。
 
@@ -101,19 +104,19 @@ excerpt: "從WOE到DSK，七個系列即將告別標準。一起了解哪些牌�
 
 ![OTJ_Enemy_fastlands](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/ee9a99e7e0c2.webp)
 
-**快地（Fastlands）** 的輪替，對對色快攻的影響可能最直接，失去前期不需橫置的雙色調色地，將降低其展開穩定度。2026年的雙色快攻套牌，如紅藍靈技、黑白加血、稍早的瑪爾都棄牌，以及最近使用了 {% mtglink "The Naked Time" %} 的紅白Momo套牌等，都受益於快地提供的穩定前期調色。快地的離去，將使各色組的調色穩定性重新平衡，並因應新印出的地牌，帶起下一輪的色組優劣勢輪轉。
+**快地（Fast land）** 的輪替，對對色快攻的影響可能最直接，失去前期不需橫置的雙色調色地，將降低其展開穩定度。2026年的雙色快攻套牌，如紅藍靈技、黑白加血、稍早的瑪爾都棄牌，以及最近使用了 {% mtglink "The Naked Time" %} 的紅白Momo套牌等，都受益於快地提供的穩定前期調色。快地的離去，將使各色組的調色穩定性重新平衡，並因應新印出的地牌，帶起下一輪的色組優劣勢輪轉。
 
 ![DSK_Ally_vergelands](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/7023e536d174.webp)
 
-**邊陲地（Vergelands）** 過去搭配基本地、電震地與 {% mtglink "Multiversal Passage" %}，讓鄰色套牌能穩定展開第二回合後的計畫，並保有第一回合一定的干擾與擴張能力。輪替後，這項優勢將消失，鄰色套牌想維持既有的遊戲計畫，代價可能是扣更多血或節奏落後。
+**邊陲地（Verge land）** 過去搭配基本地、電震地與 {% mtglink "Multiversal Passage" %}，讓鄰色套牌能穩定展開第二回合後的計畫，並保有第一回合一定的干擾與擴張能力。輪替後，這項優勢將消失，鄰色套牌想維持既有的遊戲計畫，代價可能是扣更多血或節奏落後。
 
 ![WOE_LCI_Creature_lands](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/b41ef14b4ada.webp)
 
-這10張 **變身地（Creature lands）**，較常出鏡的是[黑綠](https://scryfall.com/card/woe/258/restless-cottage)、[藍黑](https://scryfall.com/card/lci/282/restless-reef)與[白藍](https://scryfall.com/card/frc/81/restless-anchorage)這三張，基本上只在中速／控制套牌中少量使用，其他雙色快攻套牌不會想因躺地而卡住節奏。至於4C／潔斯凱控制這類咒語型套牌，已有更契合的 {% mtglink "Great Hall of the Biblioplex" %} 可選，也不會選用變身地。變身地的離去固然令人惋惜，但著重中後期價值的雙色地牌，不怕不出，只怕環境太快而用不上。
+這10張 **變身地（Creature land）**，較常出鏡的是[黑綠](https://scryfall.com/card/woe/258/restless-cottage)、[藍黑](https://scryfall.com/card/lci/282/restless-reef)與[白藍](https://scryfall.com/card/frc/81/restless-anchorage)這三張，基本上只在中速／控制套牌中少量使用，其他雙色快攻套牌不會想因躺地而卡住節奏。至於4C／潔斯凱控制這類咒語型套牌，已有更契合的 {% mtglink "Great Hall of the Biblioplex" %} 可選，也不會選用變身地。變身地的離去固然令人惋惜，但著重中後期價值的雙色地牌，不怕不出，只怕環境太快而用不上。
 
 ![MKM_Surveil_lands](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/3e389e4d4bc3.webp)
 
-至於10張 **刺探地（Surveil lands）**，進場刺探一雖然優秀，但必須橫置進場的這一點，在標準中還是太慢了。有找地地的長青賽制（近代以上）才是它們發光發熱的舞台。
+至於10張 **刺探地（Surveil land）**，進場刺探一雖然優秀，但必須橫置進場的這一點，在標準中還是太慢了。有找地地的長青賽制（近代以上）才是它們發光發熱的舞台。
 
 ![Others](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/ece46c290c9f.webp)
 
@@ -121,6 +124,21 @@ excerpt: "從WOE到DSK，七個系列即將告別標準。一起了解哪些牌�
 - {% mtglink "Cavern of Souls" %} 在元素套牌中佔有重要的位置，也是多色元素得以成立的關鍵地牌。不過，目前元素套牌轉往藍黑發展，靈魂洞窟的影響就不如先前版本來得重要。
 - {% mtglink "Fabled Passage" %} 的輪替，對於綠地落套牌會是實質性的削弱。關鍵在於它能讓第四塊地站著進場，這正好與地落套牌的關鍵四費生物 {% mtglink "Icetill Explorer" %} 、 {% mtglink "Mightform Harmonizer" %} ，甚至 {% mtglink "Sapling Nursery" %} 能否準時登場有關。新標準中，地落套牌需調整套牌結構，或可能更依賴較不穩定、須扣血的 {% mtglink "Elven Passage" %} 。
 - {% mtglink "Fountainport" %} 雖目前的使用率不高，但它曾是白底tokens套牌中的關鍵資源引擎。萬用的效果讓它在各種情境下都表現得不錯。只能產無色的缺點，在純色控制中影響不大。
+
+### 2027標準輪替後可用的調色地
+
+> **Edit on Dec 15 2026:**
+> 新增輪替後的可用地牌，目的是讓讀者有更清楚的準備方向。
+
+![](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/cf852d68d065.webp)
+輪替後，標準內還有這兩張調色地可使用，各有優缺點。
+- {% mtglink "Starting Town" %} 在三色快攻套牌中相當重要，不須產有色時可無痛產出無色魔法力，能幫三色套牌省下血量。缺點是只有前三回合進場才不會橫置，若在中速／控制套牌中使用的話，第四回合後抽到容易卡住節奏。
+- {% mtglink "Multiversal Passage" %} 場時選擇一種基本地類型，可依當下情境決定要不要支付2點生命讓它進場即可產費。作為雙色套牌 [**電震地（Shock land）**](https://scryfall.com/search?q=is%3Ashockland+f%3Astandard&unique=cards&as=grid&order=name)以外的補充很不錯，但若用在勇德犧牲這類三色快攻中，失血代價就偏高。
+
+![](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/6917134fe7d1.webp)
+除了這兩張調色地以外，10張電震地，以及5張鄰色的 **漫威地（Bastion land）**，仍是有機會在第一回合產出兩種以上的顏色。不過它們各有代價。電震地與 {% mtglink "Multiversal Passage" %} 的代價是失去2點生命，使用過多時，面對快攻容易落入下風。漫威地要求場上有 **基本地（Basic land）**，但電震地只是具有基本地類別，不算基本地，這在塞滿非基本地的三色快攻難以達成。從這兩點看，三色快攻的發展可能受到一定程度的抑制。
+
+相較快攻，中速／控制較能承受橫置進場的代價。**慢地（Slowlands）** 已是控制套牌的常用地牌，若輪替後標準變得更慢，FDN重印的 **占卜地（Scry land）** 也有被使用的機會。至於雙色快攻，鄰色有漫威地、對色有[DFT的邊陲地](https://scryfall.com/search?q=is%3Avergeland+set%3Adft&unique=cards&as=grid&order=name)，搭配基本地、電震地與少量 {% mtglink "Starting Town" %}、{% mtglink "Multiversal Passage" %}，仍能湊出可用的調色。但相較於輪替前的快地，每張替代品都多了橫置或失血的代價，前期穩定度可能因此下降。
 
 ## 非地牌輪替的影響
 
@@ -340,10 +358,11 @@ Goodbye! Dimir Midrange! 作為核心單卡，節奏干擾的忍術（Ninjutsu�
 
 {% mtgcard "Shimmering Citadel" %}
 
-從這張NAU新牌的設計，以及官方對理想節奏的說明，或許能提出一項初步假設：**2027年的雙色地牌設計，可能更願意接受橫置進場的代價，以換取中後期的資源續航。** 輪替後剩下的雙色地中， {% mtglink "Starting Town" %} 具有極大的副作用。套牌若使用過多的電震地與 {% mtglink "Multiversal Passage" %} 等牌，將因失血過多，在面對快攻時落入下風，這也變相抑制雙色與三色快攻的發展。透過輪替與地牌設計，自然讓多色套牌降速，將會是具指標性的發展。
+從這張NAU新牌的設計，以及官方對理想節奏的說明，或許能提出一項初步假設：**2027年的雙色地牌設計，可能更願意接受橫置進場的代價，以換取中後期的資源續航。** 輪替後剩下的雙色地中， {% mtglink "Starting Town" %} 具有不小的副作用。透過輪替與地牌設計，自然讓多色套牌降速，將會是具指標性的發展。
 
 不過，這僅是根據有限預覽與官方說法所做的推測。NAU能否真正讓標準節奏降速，單靠地牌設計並不足夠。2027年新標準是否有足夠的前期互動手段，中速／控制套牌是否有可靠的低費去除與高效益的掃場，以及最重要的，後續系列是否再度陷入如[BLB](https://scryfall.com/sets/blb)般「快、要更快！」的失衡渦輪。以上這些，都是新標準能否降速的重要指標，也值得我們觀察後續發展。
 
 ![Revitalize](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/81f1e20957a1.webp)
 
-<sup><span id="quote1">**註1：**</span>標準改制為三年輪替的官方聲明，可參閱[Revitalizing Standard](https://magic.wizards.com/en/news/announcements/revitalizing-standard)。</sup>
+<sup><span id="quote1">**註1：**</span>根據威世智官方於2027年11月14日發布的[Collecting Nauctis: The Sunken Realm | A First Look](https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm)，2027標準輪替將於2027年1月29日的NAU售前賽同時發生，而非一周後2027年2月5日NAU正式發售才輪替。</sup>
+<sup><span id="quote2">**註2：**</span>標準改制為三年輪替的官方聲明，可參閱[Revitalizing Standard](https://magic.wizards.com/en/news/announcements/revitalizing-standard)。</sup>
