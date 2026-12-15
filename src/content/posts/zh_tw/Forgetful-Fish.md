@@ -1,7 +1,8 @@
 ---
 title: "魚好大的魚：巨魚丹丹"
 date: "9/4/2026, 3:35:38 PM"
-updated: "2026-09-04 16:00:17"
+updated: "2026-12-15 12:09:53"
+preview: false
 categories:
   - "Others"
   - "Casual"
@@ -33,6 +34,7 @@ excerpt: "我要把你的丹丹康回牌庫頂，下回合再抽起來"
 
 最近終於組完了，也找朋友稍微玩了一下覺得挺有趣，因此想要分享給大家。
 
+
 ## 巨魚丹丹基本介紹
 
 首先先介紹一下 `巨魚丹丹 Forgetful Fish`，這是是一個休閒賽制，核心生物是 {% mtglink "Dandân" %}，與其他賽制不同，雙方玩家共用同一個純藍套牌以及墳場。
@@ -53,7 +55,7 @@ excerpt: "我要把你的丹丹康回牌庫頂，下回合再抽起來"
 一套標準的牌表會長這樣：
 [牌表連結](https://www.mtggoldfish.com/deck/7709229)
 
-![](https://guildmagesforum.tw/images/dandan-list.webp)
+![](https://guildmagesforum.tw/images/dandan-list.jpeg)
 
 ```
 10x Dandân
@@ -91,6 +93,7 @@ excerpt: "我要把你的丹丹康回牌庫頂，下回合再抽起來"
 
 也因此最初我找到一個玩家自己調整的牌表，以為那是原始版本，便按照那個版本開始去收牌了。等到下單完才發現有幾張牌跟我印象中的不一樣，後來又加點了另一單，最終收到 7X 張牌。
 
+
 ## 牌庫頂的戰爭
 
 在 `巨魚丹丹` 這個賽制中，我覺得最重要的就是操控好牌庫頂的那張牌。
@@ -102,6 +105,7 @@ excerpt: "我要把你的丹丹康回牌庫頂，下回合再抽起來"
 {% mtgcard "Predict" "C18" %}
 
 像是我與朋友的對局中，就發生我用 {% mtglink "Memory Lapse" %} 將他的 {% mtglink "Dandân" %} 康回牌庫頂後想用 {% mtglink "Predict" %} 賺兩張牌，但被搶先循環掉 {% mtglink "Lonely Sandbar" %} 破壞牌庫頂，讓我少抽一張牌的情況。
+
 
 ## 『你現在沒操控山脈？那你的丹丹死掉了』
 
@@ -123,6 +127,11 @@ excerpt: "我要把你的丹丹康回牌庫頂，下回合再抽起來"
 
 原本以為可以用 {% mtglink "Vision Charm" %} 將基本地都改為對應的類別來避免 {% mtglink "Dandân" %} 被犧牲，但後來想了下無論是回應 {% mtglink "Mind Bend" %} 丟 {% mtglink "Vision Charm" %} 或是在 {% mtglink "Mind Bend" %} 結算後丟 {% mtglink "Vision Charm" %}，中間都會有一個時間點，在這個時候 {% mtglink "Dandân" %} 會不符合生存條件而被犧牲。
 但換句話說，也可以用 {% mtglink "Vision Charm" %} 當作一費掃場，將場上的 {% mtglink "Dandân" %} 通通一掃而盡。
+
+### 2026 Dec 15 更新
+
+後來偶然發現 {% mtglink "Dandân" %} 的犧牲效應是一個觸發式異能，所以玩家其實可以回應這個堆疊再次修改文字保住 {% mtglink "Dandân" %} 的。
+
 
 ## 結語
 
