@@ -1,7 +1,8 @@
 ---
 title: "The Fish Is Huge: Forgetful Fish (Dandân)"
 date: "9/4/2026, 3:35:38 PM"
-updated: "2026-09-04 16:00:17"
+updated: "2026-12-15 12:09:53"
+preview: false
 categories:
   - "Others"
   - "Casual"
@@ -125,6 +126,10 @@ The only ways to defend are to use {% mtglink "Unsubstantiate" %} to return {% m
 
 I originally thought I could use {% mtglink "Vision Charm" %} to change the basic land types back to the corresponding ones to keep {% mtglink "Dandân" %} from being sacrificed, but after thinking about it, whether in response to {% mtglink "Mind Bend" %} I cast {% mtglink "Vision Charm" %}, or after {% mtglink "Mind Bend" %} resolves I cast {% mtglink "Vision Charm" %}, there is a moment in between when {% mtglink "Dandân" %} doesn't meet its survival condition and gets sacrificed.
 But on the flip side, you can also use {% mtglink "Vision Charm" %} as a one-mana sweeper to wipe out every {% mtglink "Dandân" %} on the battlefield.
+
+### December 15, 2026 Update
+
+I later happened to discover that {% mtglink "Dandân" %}'s sacrifice effect is a triggered ability, so a player can actually respond to it on the stack and change the text again to save {% mtglink "Dandân" %}.
 
 ## Conclusion
 
