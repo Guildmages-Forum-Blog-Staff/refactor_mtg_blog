@@ -1,7 +1,7 @@
 ---
 title: "2027年標準輪替的影響與觀察方向"
 date: "12/10/2026, 8:25:36 PM"
-updated: "2026-12-15 14:52:00"
+updated: "2026-12-15 17:00:30"
 preview: false
 categories:
   - "Standard"
@@ -133,9 +133,10 @@ excerpt: "從WOE到DSK，七個系列即將告別標準。一起了解哪些牌�
 ![](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/cf852d68d065.webp)
 輪替後，標準內還有這兩張調色地可使用，各有優缺點。
 - {% mtglink "Starting Town" %} 在三色快攻套牌中相當重要，不須產有色時可無痛產出無色魔法力，能幫三色套牌省下血量。缺點是只有前三回合進場才不會橫置，若在中速／控制套牌中使用的話，第四回合後抽到容易卡住節奏。
-- {% mtglink "Multiversal Passage" %} 場時選擇一種基本地類型，可依當下情境決定要不要支付2點生命讓它進場即可產費。作為雙色套牌 [**電震地（Shock land）**](https://scryfall.com/search?q=is%3Ashockland+f%3Astandard&unique=cards&as=grid&order=name)以外的補充很不錯，但若用在勇德犧牲這類三色快攻中，失血代價就偏高。
+- {% mtglink "Multiversal Passage" %} 進場時選擇一種基本地類型，可依當下情境決定是否支付2點生命讓它進場即可產費。作為雙色套牌 [**電震地（Shock land）**](https://scryfall.com/search?q=is%3Ashockland+f%3Astandard&unique=cards&as=grid&order=name)以外的補充很不錯，但若用在勇德犧牲這類三色快攻中，失血代價就偏高。
 
 ![](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/6917134fe7d1.webp)
+
 除了這兩張調色地以外，10張電震地，以及5張鄰色的 **漫威地（Bastion land）**，仍是有機會在第一回合產出兩種以上的顏色。不過它們各有代價。電震地的代價是失去2點生命，使用過多時，面對快攻容易落入下風。漫威地要求場上有 **基本地（Basic land）**，這在塞滿非基本地的三色快攻難以達成。從這兩點看，三色快攻的發展可能受到一定程度的抑制。
 
 相較快攻，中速／控制較能承受橫置進場的代價。**慢地（Slowlands）** 已是控制套牌的常用地牌，若輪替後標準變得更慢，FDN重印的 **占卜地（Scry land）** 也有被使用的機會。至於雙色快攻，鄰色有漫威地、對色有[DFT的邊陲地](https://scryfall.com/search?q=is%3Avergeland+set%3Adft&unique=cards&as=grid&order=name)，搭配基本地、電震地與少量 {% mtglink "Starting Town" %}、{% mtglink "Multiversal Passage" %}，仍能湊出可用的調色。但相較於輪替前的快地，每張替代品都多了橫置或失血的代價，前期穩定度可能因此下降。
