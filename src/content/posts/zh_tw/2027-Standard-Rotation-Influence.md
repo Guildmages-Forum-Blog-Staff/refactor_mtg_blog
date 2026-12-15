@@ -1,7 +1,7 @@
 ---
 title: "2027年標準輪替的影響與觀察方向"
 date: "12/10/2026, 8:25:36 PM"
-updated: "2026-12-15 14:20:54"
+updated: "2026-12-15 14:52:00"
 preview: false
 categories:
   - "Standard"
@@ -136,9 +136,11 @@ excerpt: "從WOE到DSK，七個系列即將告別標準。一起了解哪些牌�
 - {% mtglink "Multiversal Passage" %} 場時選擇一種基本地類型，可依當下情境決定要不要支付2點生命讓它進場即可產費。作為雙色套牌 [**電震地（Shock land）**](https://scryfall.com/search?q=is%3Ashockland+f%3Astandard&unique=cards&as=grid&order=name)以外的補充很不錯，但若用在勇德犧牲這類三色快攻中，失血代價就偏高。
 
 ![](https://images.guildmagesforum.tw/posts/2027-Standard-Rotation-Influence/6917134fe7d1.webp)
-除了這兩張調色地以外，10張電震地，以及5張鄰色的 **漫威地（Bastion land）**，仍是有機會在第一回合產出兩種以上的顏色。不過它們各有代價。電震地與 {% mtglink "Multiversal Passage" %} 的代價是失去2點生命，使用過多時，面對快攻容易落入下風。漫威地要求場上有 **基本地（Basic land）**，但電震地只是具有基本地類別，不算基本地，這在塞滿非基本地的三色快攻難以達成。從這兩點看，三色快攻的發展可能受到一定程度的抑制。
+除了這兩張調色地以外，10張電震地，以及5張鄰色的 **漫威地（Bastion land）**，仍是有機會在第一回合產出兩種以上的顏色。不過它們各有代價。電震地的代價是失去2點生命，使用過多時，面對快攻容易落入下風。漫威地要求場上有 **基本地（Basic land）**，這在塞滿非基本地的三色快攻難以達成。從這兩點看，三色快攻的發展可能受到一定程度的抑制。
 
 相較快攻，中速／控制較能承受橫置進場的代價。**慢地（Slowlands）** 已是控制套牌的常用地牌，若輪替後標準變得更慢，FDN重印的 **占卜地（Scry land）** 也有被使用的機會。至於雙色快攻，鄰色有漫威地、對色有[DFT的邊陲地](https://scryfall.com/search?q=is%3Avergeland+set%3Adft&unique=cards&as=grid&order=name)，搭配基本地、電震地與少量 {% mtglink "Starting Town" %}、{% mtglink "Multiversal Passage" %}，仍能湊出可用的調色。但相較於輪替前的快地，每張替代品都多了橫置或失血的代價，前期穩定度可能因此下降。
+
+附帶一提，[TRK重印了10張電震地](https://scryfall.com/search?q=is%3Ashockland+set%3Atrk&unique=cards&as=grid&order=name)是有必要的。這可以避免其中[5張EOE的電震地](https://scryfall.com/search?q=is%3Ashockland+set%3Aeoe&unique=cards&as=grid&order=name)先在2028年輪替，標準內僅剩[5張ECL的電震地](https://scryfall.com/search?q=is%3Ashockland+set%3Aecl&unique=cards&as=grid&order=name)的窘境。透過TRK的重印，所有電震地將等到2029標準輪替才被一起移除。
 
 ## 非地牌輪替的影響
 
@@ -358,7 +360,7 @@ Goodbye! Dimir Midrange! 作為核心單卡，節奏干擾的忍術（Ninjutsu�
 
 {% mtgcard "Shimmering Citadel" %}
 
-從這張NAU新牌的設計，以及官方對理想節奏的說明，或許能提出一項初步假設：**2027年的雙色地牌設計，可能更願意接受橫置進場的代價，以換取中後期的資源續航。** 輪替後剩下的雙色地中， {% mtglink "Starting Town" %} 具有不小的副作用。透過輪替與地牌設計，自然讓多色套牌降速，將會是具指標性的發展。
+從這張NAU新牌的設計，以及官方對理想節奏的說明，或許能提出一項初步假設：**2027年的雙色地牌設計，可能更願意接受橫置進場的代價，以換取中後期的資源續航。** 輪替後剩下的調色地中， {% mtglink "Starting Town" %} 、 {% mtglink "Multiversal Passage" %} 、電震地，以及[漫威地](https://scryfall.com/search?as=grid&order=name&q=oracle%3Abasic+type%3Aland+%28game%3Apaper%29+set%3Amsh+rarity%3Ar+prefer%3Abest)都有一定程度的副作用。而邊陲地只剩下DFT對色的5張，更多的是像慢地、占卜地這類有一定限制或額外效果的橫置地。透過輪替後的可用調色地與地牌設計，自然讓多色套牌降速，將會是具指標性的發展。
 
 不過，這僅是根據有限預覽與官方說法所做的推測。NAU能否真正讓標準節奏降速，單靠地牌設計並不足夠。2027年新標準是否有足夠的前期互動手段，中速／控制套牌是否有可靠的低費去除與高效益的掃場，以及最重要的，後續系列是否再度陷入如[BLB](https://scryfall.com/sets/blb)般「快、要更快！」的失衡渦輪。以上這些，都是新標準能否降速的重要指標，也值得我們觀察後續發展。
 
