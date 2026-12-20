@@ -1,6 +1,7 @@
 ---
 title: "魔風卡牌印刷小研究：日紙、美紙與閃卡到底有什麼差別？"
 date: "12/20/2026, 1:36:45 PM"
+updated: "2026-12-20 19:44:42"
 preview: false
 categories:
   - "Others"
@@ -42,7 +43,7 @@ excerpt: "日紙比較漂亮？美紙比較容易捲？閃卡為什麼會亮，�
 ![blank-foil-proxies-v0-v0teltlswsnf1](https://images.guildmagesforum.tw/posts/MTG-Card-Printing-Study-Differences-Between-Japanese-and-English-Foil/b7a458e83832.webp)
 *▲圖片來源：[Blank Foil Proxies](https://www.reddit.com/r/magicproxies/comments/1nb3oen/blank_foil_proxies/)*
 
-==普卡與閃卡最大的差異之一，就是閃卡多了這層金屬箔膜。==
+<font color="#ffff00">普卡與閃卡最大的差異之一，就是閃卡多了這層金屬箔膜。</font>
 
 ### 卡牌的基本結構
 
@@ -160,7 +161,7 @@ excerpt: "日紙比較漂亮？美紙比較容易捲？閃卡為什麼會亮，�
 ![20261215_124000](https://images.guildmagesforum.tw/posts/MTG-Card-Printing-Study-Differences-Between-Japanese-and-English-Foil/4d3415723861.webp)
 *▲印在如壓克力等透明材質上，移除白墨可以達成局部半透明效果。圖片來源、繪者：本文作者*
 
-==白墨的多寡，會直接影響最後能看到多少金屬光澤。==
+<font color="#ffff00">白墨的多寡，會直接影響最後能看到多少金屬光澤。</font>
 
 - **白墨覆蓋率較高的地方：** 銀色底材被遮住，顏色看起來比較接近一般印刷。
 - **白墨覆蓋率較低的地方：** 銀色會透出來，金屬反光也會更加明顯。
@@ -197,7 +198,7 @@ excerpt: "日紙比較漂亮？美紙比較容易捲？閃卡為什麼會亮，�
 理想情況下，墨水印上去後會逐漸流平，形成相對平整的表面。但如果墨水的流動、表面張力或乾燥速度沒有配合好，墨層就可能無法完全流平，最後留下細小的高低起伏，看起來就像橘子皮。
 
 在閃卡上，這種表面起伏有時會讓金屬反光變得更加明顯，尤其是在白墨覆蓋較少的區域。
-![20261203_152946](https://images.guildmagesforum.tw/posts/MTG-Card-Printing-Study-Differences-Between-Japanese-and-English-Foil/bd25f8f5190d.webp)
+![20261203_152946](https://images.guildmagesforum.tw/posts/MTG-Card-Printing-Study-Differences-Between-Japanese-and-English-Foil/835ecd1aae60.webp)
 *▲美紙閃，保留較多暗部細節，但部分金屬反光區域可見橘皮紋。圖片來源：自攝*
 
 這種現象也會受到墨水、表面塗層和乾燥條件影響。
@@ -211,7 +212,7 @@ excerpt: "日紙比較漂亮？美紙比較容易捲？閃卡為什麼會亮，�
 
 這就跟紙材本身的特性，以及它們對濕度的反應有關。
 
-==日紙與美紙使用的紙材不同，對環境濕度的反應也不同。==
+<font color="#ffff00">日紙與美紙使用的紙材不同，對環境濕度的反應也不同。</font>
 
 以我接觸到的卡牌來說，美紙對環境濕度的反應比較明顯，吸收水分後也比較容易產生尺寸變化；日紙則相對穩定（亞洲人知道亞洲人的痛……）。
 
@@ -221,7 +222,7 @@ excerpt: "日紙比較漂亮？美紙比較容易捲？閃卡為什麼會亮，�
 
 當紙張受到濕度影響而膨脹或收縮時，箔膜與其他材料卻不會跟著以相同幅度變化。不同材料之間產生的尺寸差異，就會形成內部應力，最後讓整張卡片彎曲。
 
-**這也是為什麼閃卡特別容易受到環境濕度影響**
+**這也是為什麼閃卡特別容易受到環境濕度影響。**
 
 如果還是不懂，那可以參考《中華一番》的昇龍餃子。雖然實際原理不完全相同，但都是不同部分變形程度不一致，最後讓整體產生彎曲。
 
