@@ -1,7 +1,7 @@
 ---
 title: "Guildmage's Forum 魔風集會所三周年運營咨文"
 date: "8/31/2026, 8:43:22 AM"
-updated: "2026-08-31 12:54:56"
+updated: "2026-12-18 16:25:12"
 preview: false
 categories:
   - "GMF Staff"
@@ -91,7 +91,7 @@ excerpt: "喜迎 Guildmages' Forum 魔風集會所三周年！"
 
 **1. 標準將重新進入輪替**
 
-自2027年2月5日第一個系列Nauctis發售後，[WOE](https://scryfall.com/sets/woe)至[DSK](https://scryfall.com/sets/dsk)這6個系列將被輪替掉<sup>[註3](#quote3)</sup>，整個賽制將剩下17個系列。雖不保證新環境必然能迎接百花齊放的套牌多樣性，但輪替至少會打破既有的環境與套牌類型，讓玩家重新評估如何應對新的標準賽制。
+自2027年1月29日第一個系列Nauctis售前賽當天，[WOE](https://scryfall.com/sets/woe)至[DSK](https://scryfall.com/sets/dsk)這7個系列將被輪替掉<sup>[註3](#quote3)</sup>，整個賽制將剩下15個系列。雖不保證新環境必然能迎接百花齊放的套牌多樣性，但輪替至少會打破既有的環境與套牌類型，讓玩家重新評估如何應對新的標準賽制。
 
 **2. 2027年減少發行標準系列數量至6個**
 
@@ -121,4 +121,4 @@ MagicCon: Tokyo已確定於2027年5月14至16日舉行。除了專業賽與各�
 
 <sup><span id="quote1">**註1：**</span>詳見[Revitalizing Standard](https://magic.wizards.com/en/news/announcements/revitalizing-standard)，標準賽制的輪替週期也從此由兩年延長為三年；此舉旨在重振實體標準賽、增加套牌與延長牌張的使用壽命，並強化在地遊戲店的賽事生態。然而，其後於2025年公布，UB聯名系列進入標準，且系列推行量增加的策略，卻讓延長輪替的標準賽制的門檻變得更高。</sup>
 <sup><span id="quote2">**註2：**</span>詳見[Banned and Restricted Announcement – August 10, 2026](https://magic.wizards.com/en/news/announcements/banned-and-restricted-august-10-2026)。標準套牌中，紅藍靈技中的[Stormchaser's Talent](https://scryfall.com/card/blb/75/stormchasers-talent)、綠地落中的[Badgermole Cub](https://scryfall.com/card/tla/167/badgermole-cub)、以及課程套牌中[Gran-Gran](https://scryfall.com/card/tla/54/gran-gran)這三張核心單卡一同被禁，標準環境透過禁牌再一次重置。</sup>
-<sup><span id="quote3">**註3：**</span>詳見[Aligning the Universes: Making All Our Sets Legal in All Our Formats](https://magic.wizards.com/en/news/announcements/aligning-the-universes-making-all-our-sets-legal-in-all-our-formats)，文中提及2027年度標準輪替將會與第一個系列發售時同步發生。</sup>
+<sup><span id="quote3">**註3：**</span>詳見[Aligning the Universes: Making All Our Sets Legal in All Our Formats](https://magic.wizards.com/en/news/announcements/aligning-the-universes-making-all-our-sets-legal-in-all-our-formats)，文中提及2027年度標準輪替將會與第一個系列同步發生。</sup>
