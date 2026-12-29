@@ -1,7 +1,7 @@
 ---
 title: "Guildmage's Forum Third Anniversary Operations Address"
 date: "8/31/2026, 8:43:22 AM"
-updated: "2026-08-31 12:54:56"
+updated: "2026-12-18 16:25:12"
 preview: false
 categories:
   - "GMF Staff"
@@ -93,7 +93,7 @@ If there is a topic you would like to see, feel free to leave a suggestion in th
 
 **1. Standard will rotate again**
 
-After the first set, Nauctis, releases on February 5, 2027, the 6 sets from [WOE](https://scryfall.com/sets/woe) through [DSK](https://scryfall.com/sets/dsk) will rotate out<sup>[Note 3](#quote3)</sup>, leaving 17 sets in the format. There is no guarantee that the new metagame will welcome a blossoming of deck diversity, but rotation will at least break up the existing metagame and deck types and let players reassess how to approach the new Standard.
+On January 29, 2027, the day of the prerelease for the first set, Nauctis, the 7 sets from [WOE](https://scryfall.com/sets/woe) through [DSK](https://scryfall.com/sets/dsk) will rotate out<sup>[Note 3](#quote3)</sup>, leaving 15 sets in the format. There is no guarantee that the new metagame will welcome a blossoming of deck diversity, but rotation will at least break up the existing metagame and deck types and let players reassess how to approach the new Standard.
 
 **2. The number of Standard sets released in 2027 drops to 6**
 
@@ -123,4 +123,4 @@ Happy third anniversary!
 
 <sup><span id="quote1">**Note 1:**</span>See [Revitalizing Standard](https://magic.wizards.com/en/news/announcements/revitalizing-standard). From then on, the Standard rotation cycle was extended from two years to three; the move aimed to revive in-person Standard play, increase the lifespan of decks and cards, and strengthen the event ecosystem of local game stores. However, the strategy announced afterward in 2025, in which UB crossover sets enter Standard and the number of releases increases, has made the barrier of the extended-rotation Standard format even higher.</sup>
 <sup><span id="quote2">**Note 2:**</span>See [Banned and Restricted Announcement – August 10, 2026](https://magic.wizards.com/en/news/announcements/banned-and-restricted-august-10-2026). Among Standard decks, three core cards were banned together: [Stormchaser's Talent](https://scryfall.com/card/blb/75/stormchasers-talent) from Izzet Prowess, [Badgermole Cub](https://scryfall.com/card/tla/167/badgermole-cub) from green landfall, and [Gran-Gran](https://scryfall.com/card/tla/54/gran-gran) from the Lessons deck. Standard was reset once again through bans.</sup>
-<sup><span id="quote3">**Note 3:**</span>See [Aligning the Universes: Making All Our Sets Legal in All Our Formats](https://magic.wizards.com/en/news/announcements/aligning-the-universes-making-all-our-sets-legal-in-all-our-formats). The article mentions that the 2027 Standard rotation will happen in sync with the release of the first set.</sup>
+<sup><span id="quote3">**Note 3:**</span>See [Aligning the Universes: Making All Our Sets Legal in All Our Formats](https://magic.wizards.com/en/news/announcements/aligning-the-universes-making-all-our-sets-legal-in-all-our-formats). The article mentions that the 2027 Standard rotation will happen in sync with the first set.</sup>
